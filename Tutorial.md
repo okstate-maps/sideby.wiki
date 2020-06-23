@@ -36,4 +36,4 @@ This page provides a step by step introduction to adding comparison layers and o
      <img alt='Enter a display name' src='https://github.com/okstate-maps/sideby/raw/master/doc/tut5.jpg'/>
    </p>
 
-
+**7.** *(Optional)* This step is pointing to a image to use as the background of the layer tile. While optional, it is highly recommended. 
